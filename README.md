@@ -1,4 +1,5 @@
 # Graph-grounded outage router
+### Video Demo Link : [Video Demo](https://drive.google.com/file/d/1ELzFwWU7vNUMEd2Da__eXdm6hxIv12Wq/view)
 Question: during partial outages, can a dependency graph avoid recommending blocked routes?
 
 ## Run
