@@ -13,7 +13,7 @@ Question: during partial outages, can a dependency graph avoid recommending bloc
 - app.py: Streamlit interface
 - test_engine.py: three checks
 
-## Explain it in four steps
+## Explaination
 1. A service works only if it is on and everything it depends on works (topological order).
 2. For a task, take the first route whose service works.
 3. The baseline matches text only, so it cannot see outages.
