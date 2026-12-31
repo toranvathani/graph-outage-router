@@ -1,0 +1,114 @@
+{
+ "services": {
+  "wifi": {
+   "label": "Campus Wi-Fi",
+   "on": true,
+   "needs": []
+  },
+  "vpn": {
+   "label": "Staff VPN",
+   "on": false,
+   "needs": []
+  },
+  "mail": {
+   "label": "Email",
+   "on": true,
+   "needs": []
+  },
+  "sits": {
+   "label": "Student portal",
+   "on": false,
+   "needs": []
+  },
+  "jobs": {
+   "label": "Jobs portal",
+   "on": false,
+   "needs": []
+  },
+  "search": {
+   "label": "Site search",
+   "on": false,
+   "needs": []
+  },
+  "phone": {
+   "label": "Phone lines",
+   "on": false,
+   "needs": []
+  },
+  "desk": {
+   "label": "In-person desks",
+   "on": true,
+   "needs": []
+  },
+  "oracle_remote": {
+   "label": "Oracle, remote",
+   "on": true,
+   "needs": [
+    "vpn"
+   ]
+  },
+  "oracle_site": {
+   "label": "Oracle, on site",
+   "on": true,
+   "needs": [
+    "wifi"
+   ]
+  }
+ },
+ "tasks": {
+  "Approve a purchase in Oracle": [
+   {
+    "needs": "oracle_remote",
+    "action": "Open Oracle remotely through the VPN."
+   },
+   {
+    "needs": "oracle_site",
+    "action": "Go on site and use Oracle over Trinity Wi-Fi."
+   },
+   {
+    "needs": "mail",
+    "action": "Reply to the automated approval prompt in the notification email."
+   }
+  ],
+  "Find my exam number": [
+   {
+    "needs": "sits",
+    "action": "Look up your exam number in Student portal."
+   },
+   {
+    "needs": "desk",
+    "action": "Ask at the Academic Registry, first floor."
+   }
+  ],
+  "Apply for a job": [
+   {
+    "needs": "jobs",
+    "action": "Apply through the jobs portal."
+   },
+   {
+    "needs": "mail",
+    "action": "External applicants: email the recruitment team with job title and reference."
+   }
+  ],
+  "Find a library database": [
+   {
+    "needs": "search",
+    "action": "Find it with site search."
+   },
+   {
+    "needs": "wifi",
+    "action": "Use Databases A-Z on Trinity Wi-Fi (some resources only)."
+   }
+  ],
+  "Contact IT": [
+   {
+    "needs": "phone",
+    "action": "Phone the IT Service Desk."
+   },
+   {
+    "needs": "mail",
+    "action": "Email the IT Service Desk."
+   }
+  ]
+ }
+}
